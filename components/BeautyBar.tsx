@@ -8,7 +8,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal, { ease } from "./Reveal";
 import { ArrowUpRight, InstagramIcon, Sparkle } from "./Icons";
 
-export default function BeautyBar() {
+export default function BeautyBar({ number = "05" }: { number?: string } = {}) {
   const [tab, setTab] = useState(beautyMenu[0].id);
   const active = beautyMenu.find((c) => c.id === tab) ?? beautyMenu[0];
   if (!beautyBar.enabled) return null;
@@ -24,7 +24,7 @@ export default function BeautyBar() {
             </Reveal>
             <SectionHeading
               id="beautybar-title"
-              number="05"
+              number={number}
               kicker="The Business — Owner & Esthetician"
               title={
                 <>

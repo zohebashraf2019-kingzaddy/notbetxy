@@ -1,32 +1,20 @@
 import { MotionProvider } from "@/components/MotionProvider";
-import Nav from "@/components/Nav";
-import Hero from "@/components/Hero";
-import Marquee from "@/components/Marquee";
-import About from "@/components/About";
-import Services from "@/components/Services";
-import Portfolio from "@/components/Portfolio";
-import Social from "@/components/Social";
 import BeautyBar from "@/components/BeautyBar";
-import MediaKit from "@/components/MediaKit";
-import Inquiry from "@/components/Inquiry";
-import Footer from "@/components/Footer";
+import BeautyBarFooter from "@/components/BeautyBarFooter";
 
+/**
+ * TEMPORARY: lash business only.
+ * The creator sections (Nav, Hero, Marquee, About, Services, Portfolio, Social,
+ * MediaKit, Inquiry, Footer) are still in /components — to bring them back,
+ * restore this file from the `main` branch.
+ */
 export default function Home() {
   return (
     <MotionProvider>
-      <Nav />
       <main id="main">
-        <Hero />
-        <Marquee />
-        <About />
-        <Services />
-        <Portfolio />
-        <Social />
-        <BeautyBar />
-        <MediaKit />
-        <Inquiry />
+        <BeautyBar number="01" />
       </main>
-      <Footer />
+      <BeautyBarFooter />
     </MotionProvider>
   );
 }
